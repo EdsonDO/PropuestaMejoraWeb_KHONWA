@@ -1,0 +1,609 @@
+[
+  {
+    "category": "Aeropuertos",
+    "items": [
+      {
+        "name": "Aeropuerto de Pollo",
+        "price": 21.0
+      },
+      {
+        "name": "Aeropuerto Especial",
+        "price": 23.0
+      },
+      {
+        "name": "Aeropuerto Wings",
+        "price": 25.0
+      }
+    ]
+  },
+  {
+    "category": "Bebidas y Gaseosas",
+    "items": [
+      {
+        "name": "Agua sin Gas",
+        "price": 4.0
+      },
+      {
+        "name": "Agua con Gas",
+        "price": 7.0
+      },
+      {
+        "name": "Inca Kola (600 ml)",
+        "price": 5.0
+      },
+      {
+        "name": "Coca Cola (600 ml)",
+        "price": 5.0
+      },
+      {
+        "name": "Inca Kola (1 Lt)",
+        "price": 8.0
+      },
+      {
+        "name": "Coca Cola (1 Lt)",
+        "price": 8.0
+      },
+      {
+        "name": "Inca Kola (1.5 Lt)",
+        "price": 12.0
+      },
+      {
+        "name": "Coca Cola (1.5 Lt)",
+        "price": 12.0
+      },
+      {
+        "name": "Vaso de Chicha",
+        "price": 4.0
+      },
+      {
+        "name": "1/2 Jarra de Chicha",
+        "price": 8.0
+      },
+      {
+        "name": "Jarra de Chicha",
+        "price": 16.0
+      },
+      {
+        "name": "1/2 Jarra de Maracuyá",
+        "price": 6.0
+      },
+      {
+        "name": "Jarra de Maracuyá",
+        "price": 14.0
+      },
+      {
+        "name": "Jarra de Limonada",
+        "price": 15.0
+      },
+      {
+        "name": "Limonada Frozen",
+        "price": 16.0
+      }
+    ]
+  },
+  {
+    "category": "Platos con Cerdo",
+    "items": [
+      {
+        "name": "Chancho al Ajo",
+        "price": 26.0
+      },
+      {
+        "name": "Chancho con Mensi",
+        "price": 26.0
+      },
+      {
+        "name": "Chancho con Piña y Durazno",
+        "price": 26.0
+      },
+      {
+        "name": "Chancho con Tausi",
+        "price": 26.0
+      },
+      {
+        "name": "Chancho con Verduras",
+        "price": 26.0
+      }
+    ]
+  },
+  {
+    "category": "Chaufas",
+    "items": [
+      {
+        "name": "Arroz Blanco",
+        "price": 7.0
+      },
+      {
+        "name": "Arroz Chaufa de Langostinos",
+        "price": 22.0
+      },
+      {
+        "name": "Chaufa con Champiñones",
+        "price": 18.0
+      },
+      {
+        "name": "Chaufa con Chancho Asado",
+        "price": 18.0
+      },
+      {
+        "name": "Chaufa con Pato Asado",
+        "price": 22.0
+      },
+      {
+        "name": "Chaufa de Pollo",
+        "price": 17.0
+      },
+      {
+        "name": "Chaufa Especial",
+        "price": 23.0
+      },
+      {
+        "name": "Porción de Chaufa",
+        "price": 10.0
+      },
+      {
+        "name": "Arroz Chaufa Familiar",
+        "price": 35.0
+      }
+    ]
+  },
+  {
+    "category": "Platos Criollos",
+    "items": [
+      {
+        "name": "Lomo Barrio",
+        "price": 30.0
+      },
+      {
+        "name": "Lomo Saltado",
+        "price": 29.0
+      },
+      {
+        "name": "Pollo Saltado",
+        "price": 24.0
+      }
+    ]
+  },
+  {
+    "category": "Platos \"Dim Sum\"",
+    "items": [
+      {
+        "name": "Siu Kao",
+        "price": 10.0
+      },
+      {
+        "name": "Sui Mai",
+        "price": 12.0
+      },
+      {
+        "name": "Wantán Frito",
+        "price": 12.0
+      }
+    ]
+  },
+  {
+    "category": "Infusiones",
+    "items": [
+      {
+        "name": "Anís",
+        "price": 3.0
+      },
+      {
+        "name": "Jazmín",
+        "price": 3.0
+      },
+      {
+        "name": "Manzanilla",
+        "price": 3.0
+      },
+      {
+        "name": "Té",
+        "price": 3.0
+      },
+      {
+        "name": "Tetera (Té, Jazmín, Anís, Manzanilla, Canela y Clavo)",
+        "price": 5.0
+      }
+    ]
+  },
+  {
+    "category": "Jugos",
+    "items": [
+      {
+        "name": "Jugo de Fresa",
+        "price": 6.0
+      },
+      {
+        "name": "Jugo de Lúcuma",
+        "price": 6.0
+      },
+      {
+        "name": "Jugo de Papaya",
+        "price": 5.0
+      },
+      {
+        "name": "Jugo de Piña",
+        "price": 5.0
+      }
+    ]
+  },
+  {
+    "category": "Las Especialidades del Khon Wa",
+    "items": [
+      {
+        "name": "Pollo al Ajo",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo al Vapor",
+        "price": 25.0
+      },
+      {
+        "name": "Pollo con Frejolito Chino",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo con Mensi",
+        "price": 25.0
+      },
+      {
+        "name": "Pollo con Tausi",
+        "price": 25.0
+      },
+      {
+        "name": "Pollo con Verduras",
+        "price": 25.0
+      },
+      {
+        "name": "Pollo Cru Yoc",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo en Salsa Curry",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Enrollado S.B",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Kay Kee",
+        "price": 30.0
+      },
+      {
+        "name": "Pollo Kay Py Tuy",
+        "price": 28.0
+      },
+      {
+        "name": "Pollo Limón Kay",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Saltado con Verduras y Almendras",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Tailandés",
+        "price": 25.0
+      }
+    ]
+  },
+  {
+    "category": "Los Clásicos de Todo Chifa",
+    "items": [
+      {
+        "name": "Kam Lu Wantán",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Chi Jau Kay",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Cinco Sabores",
+        "price": 25.0
+      },
+      {
+        "name": "Pollo Enrollado",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Saltado con Champiñones",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Saltado con Hongo y Orejas Chinas",
+        "price": 26.0
+      },
+      {
+        "name": "Pollo Ti Pa Kay",
+        "price": 26.0
+      },
+      {
+        "name": "Tay Pa Saltado a la Plancha",
+        "price": 30.0
+      }
+    ]
+  },
+  {
+    "category": "Los Tallarines del Khon Wa",
+    "items": [
+      {
+        "name": "Fan Si Sam Si",
+        "price": 26.0
+      },
+      {
+        "name": "Tallarín Sam Si",
+        "price": 28.0
+      },
+      {
+        "name": "Tallarín con Chancho Asado",
+        "price": 23.0
+      },
+      {
+        "name": "Tallarín con Pato Asado",
+        "price": 27.0
+      },
+      {
+        "name": "Tallarín con Pollo",
+        "price": 22.0
+      },
+      {
+        "name": "Tallarín con Pollo en Trozos",
+        "price": 25.0
+      }
+    ]
+  },
+  {
+    "category": "Menú",
+    "items": [
+      {
+        "name": "Menú Ejecutivo",
+        "price": 16.0
+      },
+      {
+        "name": "Pollo con Mensi",
+        "price": 16.9
+      },
+      {
+        "name": "Pollo con Tausi",
+        "price": 16.9
+      },
+      {
+        "name": "Chancho con Tamarindo",
+        "price": 17.9
+      },
+      {
+        "name": "Pollo Salsa Curry",
+        "price": 17.9
+      }
+    ]
+  },
+  {
+    "category": "Mix al Wok Combinados",
+    "items": [
+      {
+        "name": "Chaufa / Chi Jau Kay",
+        "price": 28.0
+      },
+      {
+        "name": "Chaufa / Kam Lu Wantán",
+        "price": 28.0
+      },
+      {
+        "name": "Chaufa / Pollo con Verduras",
+        "price": 28.0
+      },
+      {
+        "name": "Chaufa / Pollo Enrollado",
+        "price": 28.0
+      },
+      {
+        "name": "Chaufa / Tallarín Saltado",
+        "price": 28.0
+      },
+      {
+        "name": "Chaufa / Ti Pa Kay",
+        "price": 28.0
+      }
+    ]
+  },
+  {
+    "category": "Parrillas",
+    "items": [
+      {
+        "name": "Anticuchos de Corazón de Res",
+        "price": 20.0
+      },
+      {
+        "name": "Brocheta de Pollo",
+        "price": 22.0
+      },
+      {
+        "name": "Champiñones",
+        "price": 19.0
+      },
+      {
+        "name": "Chuleta de Cerdo",
+        "price": 23.0
+      },
+      {
+        "name": "Filete de Pollo (Pechuga)",
+        "price": 21.0
+      },
+      {
+        "name": "Filete Parrillero (Pierna)",
+        "price": 21.0
+      },
+      {
+        "name": "Lomo Fino",
+        "price": 38.0
+      },
+      {
+        "name": "Mollejitas Parrilleras",
+        "price": 20.0
+      },
+      {
+        "name": "Parrilla Khon Wa",
+        "price": 70.0
+      },
+      {
+        "name": "Parrilla para Dos",
+        "price": 60.0
+      }
+    ]
+  },
+  {
+    "category": "Platos con Pato",
+    "items": [
+      {
+        "name": "Pato al Ajo",
+        "price": 29.0
+      },
+      {
+        "name": "Pato con Mensi",
+        "price": 29.0
+      },
+      {
+        "name": "Pato con Piña y Durazno",
+        "price": 29.0
+      },
+      {
+        "name": "Pato con Tausi",
+        "price": 29.0
+      },
+      {
+        "name": "Pato con Verduras",
+        "price": 29.0
+      }
+    ]
+  },
+  {
+    "category": "Piqueos o Snacks",
+    "items": [
+      {
+        "name": "Alitas Fritas",
+        "price": 18.0
+      },
+      {
+        "name": "Chicharrón de Pollo",
+        "price": 18.0
+      },
+      {
+        "name": "Nabo Encurtido",
+        "price": 5.0
+      },
+      {
+        "name": "Piernitas Arrebosadas",
+        "price": 18.0
+      },
+      {
+        "name": "Rollitos de Pechuga",
+        "price": 18.0
+      }
+    ]
+  },
+  {
+    "category": "Menú Pollo a la Brasa",
+    "items": [
+      {
+        "name": "1 Pollo a la Brasa",
+        "price": 63.9
+      },
+      {
+        "name": "1 Pollo a la Brasa + Papas + Inca Kola (1.5 Lt)",
+        "price": 70.0
+      },
+      {
+        "name": "1 Pollo a la Brasa + Papas + Chaufa + Gaseosa (1.5 Lt)",
+        "price": 80.0
+      },
+      {
+        "name": "1/2 Pollo a la Brasa",
+        "price": 34.9
+      },
+      {
+        "name": "1/4 Pollo a la Brasa",
+        "price": 18.9
+      },
+      {
+        "name": "1/4 Pollo a la Brasa HCO",
+        "price": 16.9
+      },
+      {
+        "name": "1/4 Pollo a la Brasa + Chaufa",
+        "price": 24.0
+      },
+      {
+        "name": "Pollito con Chifa",
+        "price": 39.9
+      },
+      {
+        "name": "Miércoles de Pollito",
+        "price": 12.9
+      },
+      {
+        "name": "Promo Futbolera",
+        "price": 79.0
+      },
+      {
+        "name": "Broaster Barrio",
+        "price": 24.0
+      },
+      {
+        "name": "1/4 Pollo Broaster",
+        "price": 19.0
+      },
+      {
+        "name": "Broaster 1/8",
+        "price": 12.0
+      },
+      {
+        "name": "Porción de Papas Fritas",
+        "price": 10.0
+      }
+    ]
+  },
+  {
+    "category": "Sopas",
+    "items": [
+      {
+        "name": "Caldo de Pollo al Kion",
+        "price": 16.0
+      },
+      {
+        "name": "Caldo de Pollo de Dieta",
+        "price": 15.0
+      },
+      {
+        "name": "Sopa de Pato Especial",
+        "price": 18.0
+      },
+      {
+        "name": "Sopa Fu Chi Fu",
+        "price": 15.0
+      },
+      {
+        "name": "Sopa Pac Pow",
+        "price": 16.0
+      },
+      {
+        "name": "Sopa Wantán",
+        "price": 17.0
+      }
+    ]
+  },
+  {
+    "category": "Vinos",
+    "items": [
+      {
+        "name": "Santiago Q. (750 ml)",
+        "price": 30.0
+      },
+      {
+        "name": "Santiago Q. (2 Lt)",
+        "price": 50.0
+      }
+    ]
+  }
+]
